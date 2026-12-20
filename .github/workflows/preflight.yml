@@ -9,39 +9,39 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
     with:
       repository: metalica-program/NoetherianRings
-      commit: fa102dc789bb6c5fd15cf142fe13662ccccd9afc
+      commit: 0bd6bfde8b2534a6bc6fa7940c6ed27db17b6ec5
       pipeline_commit: c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
       request_id: kasepaper001
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"comparator_config_path":"comparator-paper-1.json","formalization_metadata_path":"formalization-paper-1.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: '{"comparator_config_path":"comparator-paper-1.json","formalization_metadata_path":"paper-1/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
   paper-2:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
     with:
       repository: metalica-program/NoetherianRings
-      commit: fa102dc789bb6c5fd15cf142fe13662ccccd9afc
+      commit: 0bd6bfde8b2534a6bc6fa7940c6ed27db17b6ec5
       pipeline_commit: c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
       request_id: kasepaper002
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"comparator_config_path":"comparator-paper-2.json","formalization_metadata_path":"formalization-paper-2.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: '{"comparator_config_path":"comparator-paper-2.json","formalization_metadata_path":"paper-2/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
   paper-3:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
     with:
       repository: metalica-program/NoetherianRings
-      commit: fa102dc789bb6c5fd15cf142fe13662ccccd9afc
+      commit: 0bd6bfde8b2534a6bc6fa7940c6ed27db17b6ec5
       pipeline_commit: c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
       request_id: kasepaper003
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"comparator_config_path":"comparator-paper-3.json","formalization_metadata_path":"formalization-paper-3.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: '{"comparator_config_path":"comparator-paper-3.json","formalization_metadata_path":"paper-3/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
   paper-4:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
     with:
       repository: metalica-program/NoetherianRings
-      commit: fa102dc789bb6c5fd15cf142fe13662ccccd9afc
+      commit: 0bd6bfde8b2534a6bc6fa7940c6ed27db17b6ec5
       pipeline_commit: c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
       request_id: kasepaper004
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"comparator_config_path":"comparator-paper-4.json","formalization_metadata_path":"formalization-paper-4.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: '{"comparator_config_path":"comparator-paper-4.json","formalization_metadata_path":"paper-4/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
