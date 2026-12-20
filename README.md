@@ -40,7 +40,7 @@ The [Challenge module](Challenge.lean) states the four results independently of 
 
 | Paper | Comparator configuration | Metadata |
 | --- | --- | --- |
-| 1 | [comparator-paper-1.json](comparator-paper-1.json) | [formalization-paper-1.yaml](formalization-paper-1.yaml) |
-| 2 | [comparator-paper-2.json](comparator-paper-2.json) | [formalization-paper-2.yaml](formalization-paper-2.yaml) |
-| 3 | [comparator-paper-3.json](comparator-paper-3.json) | [formalization-paper-3.yaml](formalization-paper-3.yaml) |
-| 4 | [comparator-paper-4.json](comparator-paper-4.json) | [formalization-paper-4.yaml](formalization-paper-4.yaml) |
+| 1 | [comparator-paper-1.json](comparator-paper-1.json) | [paper-1/formalization.yaml](paper-1/formalization.yaml) |
+| 2 | [comparator-paper-2.json](comparator-paper-2.json) | [paper-2/formalization.yaml](paper-2/formalization.yaml) |
+| 3 | [comparator-paper-3.json](comparator-paper-3.json) | [paper-3/formalization.yaml](paper-3/formalization.yaml) |
+| 4 | [comparator-paper-4.json](comparator-paper-4.json) | [paper-4/formalization.yaml](paper-4/formalization.yaml) |
