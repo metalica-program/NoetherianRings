@@ -1,4 +1,9 @@
-import RingResearch.ACMachine
+module
+
+public import RingResearch.ACMachine
+
+@[expose] public section
+
 
 /-!
 # Checking the motion in both orientations

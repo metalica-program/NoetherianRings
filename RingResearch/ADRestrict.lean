@@ -1,4 +1,9 @@
-import RingResearch.ADKernel
+module
+
+public import RingResearch.ADKernel
+
+@[expose] public section
+
 
 /-!
 # Restriction raises finite dimension by at most dim B + 1

@@ -1,4 +1,9 @@
-import RingResearch.NHAcc
+module
+
+public import RingResearch.NHAcc
+
+@[expose] public section
+
 
 /-!
 # Transfer from T to k+(X-1)T on each side

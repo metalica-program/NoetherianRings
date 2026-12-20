@@ -1,4 +1,9 @@
-import RingResearch.ACBoth
+module
+
+public import RingResearch.ACBoth
+
+@[expose] public section
+
 
 /-!
 # Constants and the conjugated subring

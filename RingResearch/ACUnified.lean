@@ -1,5 +1,10 @@
-import RingResearch.ACSpectrum
-import RingResearch.ADAnswer
+module
+
+public import RingResearch.ACSpectrum
+public import RingResearch.ADAnswer
+
+@[expose] public section
+
 
 /-!
 # One ring realizing the ideal, primitive and module-dimension conclusions

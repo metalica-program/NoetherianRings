@@ -1,8 +1,13 @@
-import RingResearch.NHOrdinary
-import RingResearch.NHSpectrum
-import RingResearch.NHBound
-import RingResearch.NHReflect
-import RingResearch.NHSeparation
+module
+
+public import RingResearch.NHOrdinary
+public import RingResearch.NHSpectrum
+public import RingResearch.NHBound
+public import RingResearch.NHReflect
+public import RingResearch.NHSeparation
+
+@[expose] public section
+
 
 /-!
 # A domain separating questions 4a and 4b, also satisfying 4c

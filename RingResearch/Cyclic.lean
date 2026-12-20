@@ -1,6 +1,11 @@
-import RingResearch.Transitions
-import Mathlib.RingTheory.Noetherian.Basic
-import Mathlib.RingTheory.Ideal.Operations
+module
+
+public import RingResearch.Transitions
+public import Mathlib.RingTheory.Noetherian.Basic
+public import Mathlib.RingTheory.Ideal.Operations
+
+@[expose] public section
+
 
 /-!
 # From cyclic quotients to the regular module

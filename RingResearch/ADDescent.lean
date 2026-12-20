@@ -1,5 +1,10 @@
-import RingResearch.ADPull
-import RingResearch.ADStage
+module
+
+public import RingResearch.ADPull
+public import RingResearch.ADStage
+
+@[expose] public section
+
 
 /-!
 # Every nonzero principal cyclic quotient has finite dimension

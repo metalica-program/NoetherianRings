@@ -1,4 +1,9 @@
-import RingResearch.ACGlobal
+module
+
+public import RingResearch.ACGlobal
+
+@[expose] public section
+
 
 /-!
 # Compatibility of all pairs of derivations on every future block

@@ -1,4 +1,9 @@
-import RingResearch.ACClassify
+module
+
+public import RingResearch.ACClassify
+
+@[expose] public section
+
 
 /-!
 # A finite field of definition from the Noetherian slice quotient

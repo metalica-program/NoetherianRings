@@ -1,4 +1,9 @@
-import RingResearch.ACBound
+module
+
+public import RingResearch.ACBound
+
+@[expose] public section
+
 
 /-!
 # Stability under changes of coordinates

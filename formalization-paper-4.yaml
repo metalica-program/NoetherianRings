@@ -1,0 +1,81 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "A Noetherian domain of global dimension two and right Krull dimension three",
+    "description": "The main theorem verifies left and right Krull dimensions two and three and right global dimension two, witnessed by a cyclic quotient.",
+    "authors": [
+      "Riki Kase"
+    ],
+    "license": "Apache-2.0",
+    "responsible_maintainers": [
+      "Riki Kase"
+    ]
+  },
+  "classification": {
+    "arxiv": [
+      "math.RA"
+    ],
+    "msc2020": [
+      "16E10",
+      "16P60",
+      "16P40",
+      "16S35"
+    ]
+  },
+  "sources": [
+    {
+      "title": "A Noetherian domain of global dimension two and right Krull dimension three",
+      "authors": [
+        "Riki Kase"
+      ],
+      "type": "preprint",
+      "id": "2612.04428v1",
+      "location": "https://hexagonmath.org/2612.04428v1",
+      "relationship": "formalizes"
+    }
+  ],
+  "status": {
+    "scope": "The main theorem verifies left and right Krull dimensions two and three and right global dimension two, witnessed by a cyclic quotient.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "OpenAI ChatGPT",
+          "OpenAI Codex"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Lean 4.36.0 and Mathlib. AI assisted in proof development, formalization and checking."
+      }
+    ],
+    "notes": "Riki Kase selected the problem and directed the investigation."
+  },
+  "fidelity": {
+    "divergences": "The cyclic witness does not specify the number of generators of the ideal. The left global dimension and the opposite-ring, direct-product and Auslander-condition remarks are outside the compared statement."
+  },
+  "review": {
+    "status": "Self-assessed",
+    "notes": "The formal proof was checked by Lean."
+  },
+  "alignment": {
+    "namespace": "RingResearch",
+    "statements": [
+      {
+        "source": "Main existence theorem",
+        "lean": "RingResearch.GD.counterexample",
+        "module": "GD6Single",
+        "status": "proved",
+        "note": "The cyclic witness does not specify the number of generators of the ideal. The left global dimension and the opposite-ring, direct-product and Auslander-condition remarks are outside the compared statement."
+      }
+    ]
+  },
+  "acknowledgements": "Lean and Mathlib contributors."
+}

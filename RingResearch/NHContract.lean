@@ -1,4 +1,9 @@
-import RingResearch.NHAnswer
+module
+
+public import RingResearch.NHAnswer
+
+@[expose] public section
+
 
 /-!
 # Ordinary primality after contraction to the diagonal coefficient ring

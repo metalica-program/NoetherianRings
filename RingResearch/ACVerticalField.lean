@@ -1,4 +1,9 @@
-import RingResearch.ACJetField
+module
+
+public import RingResearch.ACJetField
+
+@[expose] public section
+
 
 /-!
 # The vertical derivation in a block

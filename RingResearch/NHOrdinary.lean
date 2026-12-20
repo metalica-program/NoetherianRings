@@ -1,4 +1,9 @@
-import RingResearch.NHBridge
+module
+
+public import RingResearch.NHBridge
+
+@[expose] public section
+
 
 /-!
 # Ordinary primes in unital rings

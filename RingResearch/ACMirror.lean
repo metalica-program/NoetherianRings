@@ -1,4 +1,9 @@
-import RingResearch.ACMove
+module
+
+public import RingResearch.ACMove
+
+@[expose] public section
+
 
 /-!
 # Restriction on the side where the distinguished ideal is a left ideal

@@ -1,4 +1,9 @@
-import RingResearch.ACPartner
+module
+
+public import RingResearch.ACPartner
+
+@[expose] public section
+
 
 /-!
 # Reduction to the classification of right ideals after one extension

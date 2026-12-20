@@ -1,4 +1,9 @@
-import RingResearch.NHAnswer
+module
+
+public import RingResearch.NHAnswer
+
+@[expose] public section
+
 
 /-!
 # An eigenvariable outside every proper ideal

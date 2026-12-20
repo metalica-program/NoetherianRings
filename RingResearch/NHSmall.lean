@@ -1,4 +1,9 @@
-import RingResearch.NHTransfer
+module
+
+public import RingResearch.NHTransfer
+
+@[expose] public section
+
 
 /-!
 # The ring k+(X-1)T and the two Noetherian conditions

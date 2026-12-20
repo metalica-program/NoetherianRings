@@ -1,4 +1,9 @@
-import RingResearch.NHAnswer
+module
+
+public import RingResearch.NHAnswer
+
+@[expose] public section
+
 
 /-!
 # Separation by degree in an ordinary prime factor of a skew polynomial ring

@@ -1,5 +1,10 @@
-import RingResearch.Polynomials
-import Mathlib.RingTheory.Ideal.Quotient.Operations
+module
+
+public import RingResearch.Polynomials
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+
+@[expose] public section
+
 
 /-!
 # The multiplicative set avoiding all the selected variables

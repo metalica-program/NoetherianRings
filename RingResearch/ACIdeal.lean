@@ -1,4 +1,9 @@
-import RingResearch.ACConclusion
+module
+
+public import RingResearch.ACConclusion
+
+@[expose] public section
+
 
 /-!
 # The entire lattice of two-sided ideals

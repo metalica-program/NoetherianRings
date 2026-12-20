@@ -1,4 +1,9 @@
-import RingResearch.ACFit
+module
+
+public import RingResearch.ACFit
+
+@[expose] public section
+
 
 /-!
 # Transport of coordinates under one-sided conjugation

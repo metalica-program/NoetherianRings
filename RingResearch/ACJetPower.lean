@@ -1,4 +1,9 @@
-import RingResearch.ACJets
+module
+
+public import RingResearch.ACJets
+
+@[expose] public section
+
 
 /-!
 # The highest new jet after reordering a vertical power

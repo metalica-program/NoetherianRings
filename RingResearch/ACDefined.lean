@@ -1,4 +1,9 @@
-import RingResearch.ACSeparate
+module
+
+public import RingResearch.ACSeparate
+
+@[expose] public section
+
 
 /-!
 # Definition over a smaller coefficient field

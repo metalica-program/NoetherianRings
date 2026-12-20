@@ -1,4 +1,9 @@
-import RingResearch.NHPrime
+module
+
+public import RingResearch.NHPrime
+
+@[expose] public section
+
 
 /-!
 # Realizing arbitrarily long prime chains below a single maximal ideal

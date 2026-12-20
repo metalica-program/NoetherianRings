@@ -1,4 +1,9 @@
-import RingResearch.ACDetect
+module
+
+public import RingResearch.ACDetect
+
+@[expose] public section
+
 
 /-!
 # Protection survives all later conjugations

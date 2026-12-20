@@ -1,6 +1,11 @@
-import RingResearch.ModulePairs
-import RingResearch.NHFinal
-import RingResearch.ACUnified
+module
+
+public import RingResearch.ModulePairs
+public import RingResearch.NHFinal
+public import RingResearch.ACUnified
+
+@[expose] public section
+
 /-! Additional proofs for the three papers. Only the original library and Mathlib are imported. -/
 
 /- GridAll -/

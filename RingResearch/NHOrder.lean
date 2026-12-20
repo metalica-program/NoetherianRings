@@ -1,6 +1,11 @@
-import RingResearch.NHAnswer
-import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-import Mathlib.Order.OrderIsoNat
+module
+
+public import RingResearch.NHAnswer
+public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+public import Mathlib.Order.OrderIsoNat
+
+@[expose] public section
+
 
 /-!
 # Descending chains of primes and minimal elements

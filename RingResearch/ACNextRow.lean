@@ -1,4 +1,9 @@
-import RingResearch.ACDelta
+module
+
+public import RingResearch.ACDelta
+
+@[expose] public section
+
 
 /-!
 # Coefficient extraction in the next independent row

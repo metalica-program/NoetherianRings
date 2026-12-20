@@ -1,4 +1,9 @@
-import RingResearch.ACTransport
+module
+
+public import RingResearch.ACTransport
+
+@[expose] public section
+
 
 /-!
 # A generation criterion giving both orientations of the normal form

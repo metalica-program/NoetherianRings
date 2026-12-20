@@ -1,4 +1,9 @@
-import RingResearch.NHAuto
+module
+
+public import RingResearch.NHAuto
+
+@[expose] public section
+
 
 /-!
 # Coordinate flags of invariant primes

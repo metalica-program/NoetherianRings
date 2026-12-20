@@ -1,4 +1,9 @@
-import RingResearch.ACNextRow
+module
+
+public import RingResearch.ACNextRow
+
+@[expose] public section
+
 
 /-!
 # Explicit directions and compatible truncations of the derivations

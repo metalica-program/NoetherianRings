@@ -1,4 +1,9 @@
-import RingResearch.ACRetract
+module
+
+public import RingResearch.ACRetract
+
+@[expose] public section
+
 
 /-!
 # A least nonzero idempotent ideal in a Noetherian factor

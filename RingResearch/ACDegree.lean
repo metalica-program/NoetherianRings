@@ -1,4 +1,9 @@
-import RingResearch.ACScan
+module
+
+public import RingResearch.ACScan
+
+@[expose] public section
+
 
 /-!
 # Highest vertical exponent in the normal form

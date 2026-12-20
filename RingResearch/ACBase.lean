@@ -1,5 +1,10 @@
-import RingResearch.NHAcc
-import Mathlib.RingTheory.Ideal.Maps
+module
+
+public import RingResearch.NHAcc
+public import Mathlib.RingTheory.Ideal.Maps
+
+@[expose] public section
+
 
 /-!
 # Chain conditions on additive subgroups of an ambient ring

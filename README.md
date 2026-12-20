@@ -4,10 +4,10 @@ Formal proofs accompanying four papers by Riki Kase. The links in the middle col
 
 | Paper | Hexagon | Main theorem |
 | --- | --- | --- |
-| 1 | [Unequal left and right Krull dimensions of Noetherian domains](https://hexagonmath.org/2612.03346v1) | [RingResearch.paperOne](Supplement.lean#L249) |
-| 2 | [A Noetherian domain with an infinite descending chain of completely prime ideals](https://hexagonmath.org/2612.03754v2) | [RingResearch.paperTwo](Supplement.lean#L400) |
-| 3 | [A maximal ideal of infinite height in a Noetherian domain with the descending chain condition on prime ideals](https://hexagonmath.org/2612.04308v1) | [RingResearch.paperThree](Supplement.lean#L1370) |
-| 4 | [A Noetherian domain of global dimension two and right Krull dimension three](https://hexagonmath.org/2612.04428v1) | [RingResearch.GD.counterexample](GD6Single.lean#L3737) |
+| 1 | [Unequal left and right Krull dimensions of Noetherian domains](https://hexagonmath.org/2612.03346v1) | [RingResearch.paperOne](Supplement.lean#L254) |
+| 2 | [A Noetherian domain with an infinite descending chain of completely prime ideals](https://hexagonmath.org/2612.03754v2) | [RingResearch.paperTwo](Supplement.lean#L405) |
+| 3 | [A maximal ideal of infinite height in a Noetherian domain with the descending chain condition on prime ideals](https://hexagonmath.org/2612.04308v1) | [RingResearch.paperThree](Supplement.lean#L1375) |
+| 4 | [A Noetherian domain of global dimension two and right Krull dimension three](https://hexagonmath.org/2612.04428v1) | [RingResearch.GD.counterexample](GD6Single.lean#L3742) |
 
 ## Reproduce the proofs
 
@@ -33,3 +33,14 @@ Right modules are represented as left modules over the opposite ring. The first 
 4. The domain has left Krull dimension 2, right Krull dimension 3 and right global dimension 2. The theorem includes a cyclic witness without specifying the number of generators of its defining ideal.
 
 The theorem statements specify what is verified. Some proofs differ from the arguments in the papers. The formalizations do not cover every remark or historical claim. See the papers for the use of AI in developing these results.
+
+## Palomar submission files
+
+The [Challenge module](Challenge.lean) states the four results independently of their proofs. Its intentional proof holes are the statements that Comparator checks. Each numbered Comparator configuration selects the theorem for one paper. The matching metadata file records the correspondence and scope.
+
+| Paper | Comparator configuration | Metadata |
+| --- | --- | --- |
+| 1 | [comparator-paper-1.json](comparator-paper-1.json) | [formalization-paper-1.yaml](formalization-paper-1.yaml) |
+| 2 | [comparator-paper-2.json](comparator-paper-2.json) | [formalization-paper-2.yaml](formalization-paper-2.yaml) |
+| 3 | [comparator-paper-3.json](comparator-paper-3.json) | [formalization-paper-3.yaml](formalization-paper-3.yaml) |
+| 4 | [comparator-paper-4.json](comparator-paper-4.json) | [formalization-paper-4.yaml](formalization-paper-4.yaml) |

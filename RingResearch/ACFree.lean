@@ -1,5 +1,10 @@
-import RingResearch.ACFractions
-import Mathlib.Algebra.MvPolynomial.Derivation
+module
+
+public import RingResearch.ACFractions
+public import Mathlib.Algebra.MvPolynomial.Derivation
+
+@[expose] public section
+
 
 /-!
 # A field with free variables and all assigned derivations

@@ -1,4 +1,9 @@
-import RingResearch.ACTower
+module
+
+public import RingResearch.ACTower
+
+@[expose] public section
+
 
 /-!
 # Intersections with the finite stages and successive kernels

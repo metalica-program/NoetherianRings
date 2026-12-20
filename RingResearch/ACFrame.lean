@@ -1,4 +1,9 @@
-import RingResearch.ACGenerate
+module
+
+public import RingResearch.ACGenerate
+
+@[expose] public section
+
 
 /-!
 # Successive slices and relations between coefficient vectors

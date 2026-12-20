@@ -1,4 +1,9 @@
-import RingResearch.ACBase
+module
+
+public import RingResearch.ACBase
+
+@[expose] public section
+
 
 /-!
 # Restriction to a subring containing a principal right ideal

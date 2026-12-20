@@ -1,7 +1,12 @@
-import RingResearch.NHBridge
-import RingResearch.NHDegree
-import RingResearch.NHContract
-import RingResearch.NHVariable
+module
+
+public import RingResearch.NHBridge
+public import RingResearch.NHDegree
+public import RingResearch.NHContract
+public import RingResearch.NHVariable
+
+@[expose] public section
+
 
 /-!
 # Ordinary prime ideals of the skew ring in the height example

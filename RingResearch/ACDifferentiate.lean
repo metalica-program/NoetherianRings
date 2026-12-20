@@ -1,4 +1,9 @@
-import RingResearch.ACJetPower
+module
+
+public import RingResearch.ACJetPower
+
+@[expose] public section
+
 
 /-!
 # Detecting the coefficient derivative in the next row

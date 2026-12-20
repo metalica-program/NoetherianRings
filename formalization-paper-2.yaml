@@ -1,0 +1,80 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "A Noetherian domain with an infinite descending chain of completely prime ideals",
+    "description": "The main theorem constructs the bilateral Noetherian rational domain, its completely prime chain and primitive factors, and finite dimension bounds for proper cyclic quotients.",
+    "authors": [
+      "Riki Kase"
+    ],
+    "license": "Apache-2.0",
+    "responsible_maintainers": [
+      "Riki Kase"
+    ]
+  },
+  "classification": {
+    "arxiv": [
+      "math.RA"
+    ],
+    "msc2020": [
+      "16P40",
+      "16P60",
+      "16N60"
+    ]
+  },
+  "sources": [
+    {
+      "title": "A Noetherian domain with an infinite descending chain of completely prime ideals",
+      "authors": [
+        "Riki Kase"
+      ],
+      "type": "preprint",
+      "id": "2612.03754v2",
+      "location": "https://hexagonmath.org/2612.03754v2",
+      "relationship": "formalizes"
+    }
+  ],
+  "status": {
+    "scope": "The main theorem constructs the bilateral Noetherian rational domain, its completely prime chain and primitive factors, and finite dimension bounds for proper cyclic quotients.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "OpenAI ChatGPT",
+          "OpenAI Codex"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Lean 4.36.0 and Mathlib. AI assisted in proof development, formalization and checking."
+      }
+    ],
+    "notes": "Riki Kase selected the problem and directed the investigation."
+  },
+  "fidelity": {
+    "divergences": "The registered result adds the quotient isomorphism and finiteness of proper cyclic quotients. The historical discussion of the quoted proof sketch is outside the theorem."
+  },
+  "review": {
+    "status": "Self-assessed",
+    "notes": "The formal proof was checked by Lean."
+  },
+  "alignment": {
+    "namespace": "RingResearch",
+    "statements": [
+      {
+        "source": "Main existence theorem",
+        "lean": "RingResearch.paperTwo",
+        "module": "Supplement",
+        "status": "proved",
+        "note": "The registered result adds the quotient isomorphism and finiteness of proper cyclic quotients. The historical discussion of the quoted proof sketch is outside the theorem."
+      }
+    ]
+  },
+  "acknowledgements": "Lean and Mathlib contributors."
+}

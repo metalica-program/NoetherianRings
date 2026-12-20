@@ -1,4 +1,9 @@
-import RingResearch.ACDifferentiate
+module
+
+public import RingResearch.ACDifferentiate
+
+@[expose] public section
+
 
 /-!
 # Removing the field extension, then looking at the highest vertical power

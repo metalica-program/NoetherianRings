@@ -1,5 +1,10 @@
-import RingResearch.ADFlags
-import RingResearch.ACSetup
+module
+
+public import RingResearch.ADFlags
+public import RingResearch.ACSetup
+
+@[expose] public section
+
 
 /-!
 # Finite dimension bounds on intervals of right submodules

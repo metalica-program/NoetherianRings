@@ -1,7 +1,12 @@
-import RingResearch.ADUpper
-import RingResearch.ADLower
-import RingResearch.ACStrong
-import RingResearch.ModuleVersion
+module
+
+public import RingResearch.ADUpper
+public import RingResearch.ADLower
+public import RingResearch.ACStrong
+public import RingResearch.ModuleVersion
+
+@[expose] public section
+
 
 /-!
 # Exact Gabriel–Rentschler dimensions of the descending-chain example

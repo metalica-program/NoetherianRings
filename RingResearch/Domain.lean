@@ -1,5 +1,10 @@
-import RingResearch.Degrees
-import RingResearch.Clear
+module
+
+public import RingResearch.Degrees
+public import RingResearch.Clear
+
+@[expose] public section
+
 
 /-!
 # Absence of zero divisors

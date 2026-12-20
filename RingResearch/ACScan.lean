@@ -1,4 +1,9 @@
-import RingResearch.ACFirst
+module
+
+public import RingResearch.ACFirst
+
+@[expose] public section
+
 
 /-!
 # Coefficient extraction and differentiation as additive graphs

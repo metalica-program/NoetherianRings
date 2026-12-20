@@ -1,5 +1,10 @@
-import RingResearch.Grid
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import RingResearch.Grid
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
+
 
 /-!
 # Staggered finite-dimensional layers, with deviation omega

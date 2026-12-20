@@ -1,4 +1,9 @@
-import RingResearch.ACEliminate
+module
+
+public import RingResearch.ACEliminate
+
+@[expose] public section
+
 
 /-!
 # Normal forms for a single extension

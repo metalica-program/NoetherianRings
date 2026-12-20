@@ -1,5 +1,10 @@
-import RingResearch.ACFunctional
-import Mathlib.Algebra.Field.Subfield.Basic
+module
+
+public import RingResearch.ACFunctional
+public import Mathlib.Algebra.Field.Subfield.Basic
+
+@[expose] public section
+
 
 /-!
 # A common coefficient field in the ambient ring

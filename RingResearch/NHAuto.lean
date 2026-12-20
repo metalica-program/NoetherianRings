@@ -1,4 +1,9 @@
-import RingResearch.NHBlocks
+module
+
+public import RingResearch.NHBlocks
+
+@[expose] public section
+
 
 /-!
 # Diagonal scaling and its extension to the block localization

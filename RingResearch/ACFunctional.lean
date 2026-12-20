@@ -1,4 +1,9 @@
-import RingResearch.ACFrame
+module
+
+public import RingResearch.ACFrame
+
+@[expose] public section
+
 
 /-!
 # Independence of the old coordinates after extending the coefficients

@@ -1,5 +1,10 @@
-import RingResearch.ACSetup
-import Mathlib.Tactic.NoncommRing
+module
+
+public import RingResearch.ACSetup
+public import Mathlib.Tactic.NoncommRing
+
+@[expose] public section
+
 
 /-!
 # Degree by repeated commutation

@@ -1,0 +1,79 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Unequal left and right Krull dimensions of Noetherian domains",
+    "description": "The main theorem realizes the pair of module Krull dimensions for positive finite and omega parameters and fixes classical Krull dimension one.",
+    "authors": [
+      "Riki Kase"
+    ],
+    "license": "Apache-2.0",
+    "responsible_maintainers": [
+      "Riki Kase"
+    ]
+  },
+  "classification": {
+    "arxiv": [
+      "math.RA"
+    ],
+    "msc2020": [
+      "16P40",
+      "16P60"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Unequal left and right Krull dimensions of Noetherian domains",
+      "authors": [
+        "Riki Kase"
+      ],
+      "type": "preprint",
+      "id": "2612.03346v1",
+      "location": "https://hexagonmath.org/2612.03346v1",
+      "relationship": "formalizes"
+    }
+  ],
+  "status": {
+    "scope": "The main theorem realizes the pair of module Krull dimensions for positive finite and omega parameters and fixes classical Krull dimension one.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "OpenAI ChatGPT",
+          "OpenAI Codex"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Lean 4.36.0 and Mathlib. AI assisted in proof development, formalization and checking."
+      }
+    ],
+    "notes": "Riki Kase selected the problem and directed the investigation."
+  },
+  "fidelity": {
+    "divergences": "The proof of the classical spectrum assertion uses a descending chain condition argument. The numerical bound on coefficient-module length is not part of the registered theorem."
+  },
+  "review": {
+    "status": "Self-assessed",
+    "notes": "The formal proof was checked by Lean."
+  },
+  "alignment": {
+    "namespace": "RingResearch",
+    "statements": [
+      {
+        "source": "Main existence theorem",
+        "lean": "RingResearch.paperOne",
+        "module": "Supplement",
+        "status": "proved",
+        "note": "The proof of the classical spectrum assertion uses a descending chain condition argument. The numerical bound on coefficient-module length is not part of the registered theorem."
+      }
+    ]
+  },
+  "acknowledgements": "Lean and Mathlib contributors."
+}

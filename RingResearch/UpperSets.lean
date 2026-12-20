@@ -1,9 +1,14 @@
-import RingResearch.Deviation
-import Mathlib.SetTheory.Ordinal.Arithmetic
-import Mathlib.Order.OrderIsoNat
-import Mathlib.Order.WellFoundedSet
-import Mathlib.Order.UpperLower.Closure
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import RingResearch.Deviation
+public import Mathlib.SetTheory.Ordinal.Arithmetic
+public import Mathlib.Order.OrderIsoNat
+public import Mathlib.Order.WellFoundedSet
+public import Mathlib.Order.UpperLower.Closure
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
+
 
 /-!
 # Intervals and upper sets

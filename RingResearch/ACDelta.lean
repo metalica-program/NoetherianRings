@@ -1,4 +1,9 @@
-import RingResearch.ACConstants
+module
+
+public import RingResearch.ACConstants
+
+@[expose] public section
+
 
 /-!
 # The horizontal motion of the jets

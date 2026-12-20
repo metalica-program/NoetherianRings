@@ -1,7 +1,12 @@
-import Mathlib.SetTheory.Ordinal.Basic
-import Mathlib.Order.Filter.AtTopBot.Basic
-import Mathlib.Order.Interval.Set.Basic
-import Mathlib.Order.Hom.Basic
+module
+
+public import Mathlib.SetTheory.Ordinal.Basic
+public import Mathlib.Order.Filter.AtTopBot.Basic
+public import Mathlib.Order.Interval.Set.Basic
+public import Mathlib.Order.Hom.Basic
+
+@[expose] public section
+
 
 /-!
 # Gabriel–Rentschler dimension via deviation

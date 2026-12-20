@@ -1,4 +1,9 @@
-import RingResearch.ACTangent
+module
+
+public import RingResearch.ACTangent
+
+@[expose] public section
+
 
 /-!
 # One-stage criterion

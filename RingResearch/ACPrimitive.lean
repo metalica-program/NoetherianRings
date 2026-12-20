@@ -1,5 +1,10 @@
-import RingResearch.ACRetract
-import RingResearch.ACStrong
+module
+
+public import RingResearch.ACRetract
+public import RingResearch.ACStrong
+
+@[expose] public section
+
 
 /-!
 # A two-sided Noetherian fully prime domain which is primitive on neither side

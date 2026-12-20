@@ -1,4 +1,9 @@
-import RingResearch.ACVector
+module
+
+public import RingResearch.ACVector
+
+@[expose] public section
+
 
 /-!
 # Descent of coefficients by elimination

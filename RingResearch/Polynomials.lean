@@ -1,11 +1,16 @@
-import RingResearch.Bits
-import RingResearch.Twisted
-import Mathlib.Algebra.MvPolynomial.Division
-import Mathlib.Algebra.MvPolynomial.Rename
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.RingTheory.MvPolynomial.Basic
-import Mathlib.Algebra.Field.Rat
-import Mathlib.Algebra.MvPolynomial.Equiv
+module
+
+public import RingResearch.Bits
+public import RingResearch.Twisted
+public import Mathlib.Algebra.MvPolynomial.Division
+public import Mathlib.Algebra.MvPolynomial.Rename
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.RingTheory.MvPolynomial.Basic
+public import Mathlib.Algebra.Field.Rat
+public import Mathlib.Algebra.MvPolynomial.Equiv
+
+@[expose] public section
+
 
 /-!
 # Two sets of indeterminates

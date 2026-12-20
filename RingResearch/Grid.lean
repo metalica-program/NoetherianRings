@@ -1,8 +1,13 @@
-import RingResearch.UpperSets
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Sets
+module
+
+public import RingResearch.UpperSets
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Sets
+
+@[expose] public section
+
 
 /-!
 # Upper sets in finite powers of the natural numbers

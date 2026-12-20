@@ -1,5 +1,10 @@
-import RingResearch.NHBlocks
-import Mathlib.RingTheory.PrincipalIdealDomain
+module
+
+public import RingResearch.NHBlocks
+public import Mathlib.RingTheory.PrincipalIdealDomain
+
+@[expose] public section
+
 
 /-!
 # Noetherianity of the block localization

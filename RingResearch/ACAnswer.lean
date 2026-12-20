@@ -1,4 +1,9 @@
-import RingResearch.ACDirection
+module
+
+public import RingResearch.ACDirection
+
+@[expose] public section
+
 
 /-!
 # Problem 4(a),(c) — a two-sided Noetherian domain

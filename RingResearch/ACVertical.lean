@@ -1,4 +1,9 @@
-import RingResearch.ACScalar
+module
+
+public import RingResearch.ACScalar
+
+@[expose] public section
+
 
 /-!
 # Coefficient functionals for the new operator

@@ -1,4 +1,9 @@
-import RingResearch.ACOrder
+module
+
+public import RingResearch.ACOrder
+
+@[expose] public section
+
 
 /-!
 # The centralizer of a coordinate

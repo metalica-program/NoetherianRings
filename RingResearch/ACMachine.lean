@@ -1,4 +1,9 @@
-import RingResearch.ACPartnerRing
+module
+
+public import RingResearch.ACPartnerRing
+
+@[expose] public section
+
 
 /-!
 # Assembling the operator tower and its two residue calculations

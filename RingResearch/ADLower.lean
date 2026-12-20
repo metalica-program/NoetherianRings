@@ -1,5 +1,10 @@
-import RingResearch.Cyclic
-import RingResearch.ACAdjacent
+module
+
+public import RingResearch.Cyclic
+public import RingResearch.ACAdjacent
+
+@[expose] public section
+
 
 /-!
 # Lower bounds from chains of completely prime two-sided ideals

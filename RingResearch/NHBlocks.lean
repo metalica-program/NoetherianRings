@@ -1,11 +1,16 @@
-import RingResearch.NHChain
-import Mathlib.Algebra.MvPolynomial.Rename
-import Mathlib.Algebra.MvPolynomial.Variables
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.RingTheory.MvPolynomial.Localization
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.RingTheory.Localization.Ideal
-import Mathlib.RingTheory.Polynomial.Basic
+module
+
+public import RingResearch.NHChain
+public import Mathlib.Algebra.MvPolynomial.Rename
+public import Mathlib.Algebra.MvPolynomial.Variables
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.RingTheory.MvPolynomial.Localization
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.Localization.Ideal
+public import Mathlib.RingTheory.Polynomial.Basic
+
+@[expose] public section
+
 
 /-!
 # Disjoint blocks of variables and the Nagata localization

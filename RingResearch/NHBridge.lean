@@ -1,4 +1,9 @@
-import RingResearch.NHAnswer
+module
+
+public import RingResearch.NHAnswer
+
+@[expose] public section
+
 
 /-!
 # Transporting ordinary two-sided prime ideals to the skew polynomial ring

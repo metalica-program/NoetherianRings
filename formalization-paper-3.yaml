@@ -1,0 +1,81 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "A maximal ideal of infinite height in a Noetherian domain with the descending chain condition on prime ideals",
+    "description": "The main theorem gives the infinite-height maximal ideal, finite heights elsewhere, complete primeness, prime descending chain condition and absence of a finite left or right Krull dimension bound.",
+    "authors": [
+      "Riki Kase"
+    ],
+    "license": "Apache-2.0",
+    "responsible_maintainers": [
+      "Riki Kase"
+    ]
+  },
+  "classification": {
+    "arxiv": [
+      "math.RA"
+    ],
+    "msc2020": [
+      "16P40",
+      "16P70",
+      "16N60",
+      "16S36"
+    ]
+  },
+  "sources": [
+    {
+      "title": "A maximal ideal of infinite height in a Noetherian domain with the descending chain condition on prime ideals",
+      "authors": [
+        "Riki Kase"
+      ],
+      "type": "preprint",
+      "id": "2612.04308v1",
+      "location": "https://hexagonmath.org/2612.04308v1",
+      "relationship": "formalizes"
+    }
+  ],
+  "status": {
+    "scope": "The main theorem gives the infinite-height maximal ideal, finite heights elsewhere, complete primeness, prime descending chain condition and absence of a finite left or right Krull dimension bound.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "OpenAI ChatGPT",
+          "OpenAI Codex"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Lean 4.36.0 and Mathlib. AI assisted in proof development, formalization and checking."
+      }
+    ],
+    "notes": "Riki Kase selected the problem and directed the investigation."
+  },
+  "fidelity": {
+    "divergences": "The exact height formula and spectrum classification are supporting declarations in Supplement.lean. Comparator targets the main existence theorem."
+  },
+  "review": {
+    "status": "Self-assessed",
+    "notes": "The formal proof was checked by Lean."
+  },
+  "alignment": {
+    "namespace": "RingResearch",
+    "statements": [
+      {
+        "source": "Main existence theorem",
+        "lean": "RingResearch.paperThree",
+        "module": "Supplement",
+        "status": "proved",
+        "note": "The exact height formula and spectrum classification are supporting declarations in Supplement.lean. Comparator targets the main existence theorem."
+      }
+    ]
+  },
+  "acknowledgements": "Lean and Mathlib contributors."
+}

@@ -1,5 +1,10 @@
-import RingResearch.NHOrder
-import RingResearch.NHBridge
+module
+
+public import RingResearch.NHOrder
+public import RingResearch.NHBridge
+
+@[expose] public section
+
 
 /-!
 # Finite height of each prime of the skew polynomial ring

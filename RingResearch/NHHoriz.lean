@@ -1,4 +1,9 @@
-import RingResearch.NHEigen
+module
+
+public import RingResearch.NHEigen
+
+@[expose] public section
+
 
 /-!
 # A cyclic layer for the kernel of X-1 on T/U

@@ -1,4 +1,9 @@
-import RingResearch.ADWindow
+module
+
+public import RingResearch.ADWindow
+
+@[expose] public section
+
 
 /-!
 # Uniform bounds on kernels of multiplication by a fixed operator

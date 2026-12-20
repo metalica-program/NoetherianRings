@@ -1,5 +1,10 @@
-import RingResearch.NHSmall
-import Mathlib.RingTheory.Ideal.Maps
+module
+
+public import RingResearch.NHSmall
+public import Mathlib.RingTheory.Ideal.Maps
+
+@[expose] public section
+
 
 /-!
 # Completely prime extensions and contractions

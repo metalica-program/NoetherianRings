@@ -1,4 +1,9 @@
-import RingResearch.ACContract
+module
+
+public import RingResearch.ACContract
+
+@[expose] public section
+
 
 /-!
 # Ascending chains via the leading coefficient in a slice

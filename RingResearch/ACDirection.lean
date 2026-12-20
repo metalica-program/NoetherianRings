@@ -1,4 +1,9 @@
-import RingResearch.ACLaw
+module
+
+public import RingResearch.ACLaw
+
+@[expose] public section
+
 
 /-!
 # Simultaneous noncharacteristic directions

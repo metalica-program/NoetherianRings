@@ -1,4 +1,9 @@
-import RingResearch.ACFamily
+module
+
+public import RingResearch.ACFamily
+
+@[expose] public section
+
 
 /-!
 # Finite operator rings: domain, simplicity, both chain conditions

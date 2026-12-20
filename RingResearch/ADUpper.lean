@@ -1,5 +1,10 @@
-import RingResearch.ADDescent
-import RingResearch.ACApply
+module
+
+public import RingResearch.ADDescent
+public import RingResearch.ACApply
+
+@[expose] public section
+
 
 /-!
 # Upper bounds for the regular modules on both sides

@@ -1,4 +1,9 @@
-import RingResearch.ACStage
+module
+
+public import RingResearch.ACStage
+
+@[expose] public section
+
 
 /-!
 # From one step of the tower to splitting at every finite depth

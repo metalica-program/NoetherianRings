@@ -1,5 +1,10 @@
-import RingResearch.Answers
-import Mathlib.LinearAlgebra.Quotient.Basic
+module
+
+public import RingResearch.Answers
+public import Mathlib.LinearAlgebra.Quotient.Basic
+
+@[expose] public section
+
 
 /-!
 # Direct comparison with the module-quotient definition

@@ -1,4 +1,9 @@
-import RingResearch.ACRail
+module
+
+public import RingResearch.ACRail
+
+@[expose] public section
+
 
 /-!
 # The scalar tower and its operator realization

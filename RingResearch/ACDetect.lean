@@ -1,4 +1,9 @@
-import RingResearch.ACTest
+module
+
+public import RingResearch.ACTest
+
+@[expose] public section
+
 
 /-!
 # The triangular test protects all nonzero elements simultaneously

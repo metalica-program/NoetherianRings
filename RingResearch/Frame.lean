@@ -1,6 +1,11 @@
-import RingResearch.Cyclic
-import Mathlib.Data.Finsupp.Basic
-import Mathlib.Algebra.Ring.Opposite
+module
+
+public import RingResearch.Cyclic
+public import Mathlib.Data.Finsupp.Basic
+public import Mathlib.Algebra.Ring.Opposite
+
+@[expose] public section
+
 
 /-!
 # Coordinates on a twisted direct sum and on its opposite ring

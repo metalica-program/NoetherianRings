@@ -1,6 +1,11 @@
-import RingResearch.Divisors
-import Mathlib.RingTheory.Localization.Basic
-import Mathlib.RingTheory.Localization.FractionRing
+module
+
+public import RingResearch.Divisors
+public import Mathlib.RingTheory.Localization.Basic
+public import Mathlib.RingTheory.Localization.FractionRing
+
+@[expose] public section
+
 
 /-!
 # The localized coefficient ring

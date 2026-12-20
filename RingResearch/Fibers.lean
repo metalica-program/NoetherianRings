@@ -1,4 +1,9 @@
-import RingResearch.Frame
+module
+
+public import RingResearch.Frame
+
+@[expose] public section
+
 
 /-!
 # The special principal quotients

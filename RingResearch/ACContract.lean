@@ -1,4 +1,9 @@
-import RingResearch.ACSlice
+module
+
+public import RingResearch.ACSlice
+
+@[expose] public section
+
 
 /-!
 # Right spans, and Noetherian descent to the kernel of a derivation

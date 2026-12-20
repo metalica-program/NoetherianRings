@@ -1,4 +1,9 @@
-import RingResearch.ACFlags
+module
+
+public import RingResearch.ACFlags
+
+@[expose] public section
+
 
 /-!
 # Recovering both Noetherian conditions from the local tests

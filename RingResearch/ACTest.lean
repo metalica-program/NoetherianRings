@@ -1,4 +1,9 @@
-import RingResearch.ACLeibniz
+module
+
+public import RingResearch.ACLeibniz
+
+@[expose] public section
+
 
 /-!
 # A triangular test for a direction to detect every old operator

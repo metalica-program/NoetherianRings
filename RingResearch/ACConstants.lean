@@ -1,4 +1,9 @@
-import RingResearch.ACVerticalField
+module
+
+public import RingResearch.ACVerticalField
+
+@[expose] public section
+
 
 /-!
 # The vertical derivation has precisely the old constants

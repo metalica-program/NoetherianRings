@@ -1,5 +1,10 @@
-import RingResearch.ACDescent
-import Mathlib.Algebra.Ring.Subring.MulOpposite
+module
+
+public import RingResearch.ACDescent
+public import Mathlib.Algebra.Ring.Subring.MulOpposite
+
+@[expose] public section
+
 
 /-!
 # Building the infinite ring inside a common ambient operator ring

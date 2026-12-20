@@ -1,4 +1,9 @@
-import RingResearch.ACSlots
+module
+
+public import RingResearch.ACSlots
+
+@[expose] public section
+
 
 /-!
 # The coefficient projections of a block

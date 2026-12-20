@@ -1,4 +1,9 @@
-import RingResearch.ACLead
+module
+
+public import RingResearch.ACLead
+
+@[expose] public section
+
 
 /-!
 # Generation and coefficient subrings

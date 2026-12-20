@@ -1,7 +1,12 @@
-import RingResearch.NHNoether
-import Mathlib.Algebra.Algebra.Basic
-import Mathlib.Algebra.Field.Basic
-import Mathlib.Tactic.Ring
+module
+
+public import RingResearch.NHNoether
+public import Mathlib.Algebra.Algebra.Basic
+public import Mathlib.Algebra.Field.Basic
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
+
 
 /-!
 # Separating monomial eigenvectors in invariant quotients

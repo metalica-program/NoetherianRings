@@ -1,4 +1,9 @@
-import RingResearch.ACMotions
+module
+
+public import RingResearch.ACMotions
+
+@[expose] public section
+
 
 /-!
 # Both local classifications and transport of the test

@@ -1,4 +1,9 @@
-import RingResearch.ACPrime
+module
+
+public import RingResearch.ACPrime
+
+@[expose] public section
+
 
 /-!
 # A sufficient condition for a negative answer to 4a and 4c

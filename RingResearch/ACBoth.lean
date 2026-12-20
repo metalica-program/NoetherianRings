@@ -1,4 +1,9 @@
-import RingResearch.ACConclusion
+module
+
+public import RingResearch.ACConclusion
+
+@[expose] public section
+
 
 /-!
 # The right and opposite towers, including the conjugated coefficient ring

@@ -1,4 +1,9 @@
-import RingResearch.ACSupport
+module
+
+public import RingResearch.ACSupport
+
+@[expose] public section
+
 
 /-!
 # Infinitely many blocks of jet variables

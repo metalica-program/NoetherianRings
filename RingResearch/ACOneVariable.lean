@@ -1,4 +1,9 @@
-import RingResearch.ACPool
+module
+
+public import RingResearch.ACPool
+
+@[expose] public section
+
 
 /-!
 # A rational function with zero partial derivative omits that variable

@@ -1,4 +1,9 @@
-import RingResearch.ACPeel
+module
+
+public import RingResearch.ACPeel
+
+@[expose] public section
+
 
 /-!
 # Classification in terms of the field-of-definition bound

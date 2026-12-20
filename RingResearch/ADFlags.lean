@@ -1,4 +1,9 @@
-import RingResearch.Cyclic
+module
+
+public import RingResearch.Cyclic
+
+@[expose] public section
+
 
 /-!
 # Deviation of increasing sequences

@@ -1,5 +1,10 @@
-import RingResearch.Crossing
-import RingResearch.Fibers
+module
+
+public import RingResearch.Crossing
+public import RingResearch.Fibers
+
+@[expose] public section
+
 
 /-!
 # The dimension formula under an explicit hypothesis on structure constants

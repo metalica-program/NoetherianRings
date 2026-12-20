@@ -1,5 +1,10 @@
-import RingResearch.Localization
-import Mathlib.RingTheory.MvPolynomial.MonomialOrder
+module
+
+public import RingResearch.Localization
+public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
+
+@[expose] public section
+
 
 namespace RingResearch.Model
 noncomputable section

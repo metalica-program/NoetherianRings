@@ -1,5 +1,10 @@
-import RingResearch.NHBridge
-import RingResearch.NHOrder
+module
+
+public import RingResearch.NHBridge
+public import RingResearch.NHOrder
+
+@[expose] public section
+
 
 /-!
 # Separating DCC from pointwise finite prime height

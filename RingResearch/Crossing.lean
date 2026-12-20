@@ -1,5 +1,10 @@
-import RingResearch.Frame
-import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+module
+
+public import RingResearch.Frame
+public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+
+@[expose] public section
+
 
 /-!
 # Intersection of a nonzero ideal with the coefficient ring

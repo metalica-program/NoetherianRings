@@ -1,4 +1,9 @@
-import RingResearch.ACOneVariable
+module
+
+public import RingResearch.ACOneVariable
+
+@[expose] public section
+
 
 /-!
 # Descent to the variables actually needed by a rational expression

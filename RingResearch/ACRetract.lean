@@ -1,5 +1,10 @@
-import RingResearch.ACIdeal
-import Mathlib.RingTheory.SimpleModule.Basic
+module
+
+public import RingResearch.ACIdeal
+public import Mathlib.RingTheory.SimpleModule.Basic
+
+@[expose] public section
+
 
 /-!
 # A test for nonprimitivity using ring endomorphisms

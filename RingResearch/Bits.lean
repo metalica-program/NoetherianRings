@@ -1,7 +1,12 @@
-import RingResearch.Formula
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Finsupp.Fintype
-import Mathlib.Data.Finsupp.Order
+module
+
+public import RingResearch.Formula
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Finsupp.Fintype
+public import Mathlib.Data.Finsupp.Order
+
+@[expose] public section
+
 
 /-!
 # The elementary abelian group and the carry in binary addition

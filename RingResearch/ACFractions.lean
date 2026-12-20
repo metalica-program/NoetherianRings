@@ -1,6 +1,11 @@
-import RingResearch.ACOperators
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.Tactic.LinearCombination
+module
+
+public import RingResearch.ACOperators
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
+
 
 /-!
 # Derivations of a fraction field, by implicit differentiation

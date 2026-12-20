@@ -1,5 +1,10 @@
-import RingResearch.ACPrimitive
-import RingResearch.ACAdjacent
+module
+
+public import RingResearch.ACPrimitive
+public import RingResearch.ACAdjacent
+
+@[expose] public section
+
 
 /-!
 # The primitive ideals are precisely the nonzero proper two-sided ideals

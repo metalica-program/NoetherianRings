@@ -1,4 +1,9 @@
-import RingResearch.ACApply
+module
+
+public import RingResearch.ACApply
+
+@[expose] public section
+
 
 /-!
 # Realizing the operator relations on the whole field

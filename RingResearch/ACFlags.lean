@@ -1,4 +1,9 @@
-import RingResearch.ACSplit
+module
+
+public import RingResearch.ACSplit
+
+@[expose] public section
+
 
 /-!
 # Detection by ascending flags on the first stage

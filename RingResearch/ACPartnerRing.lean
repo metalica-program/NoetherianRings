@@ -1,4 +1,9 @@
-import RingResearch.ACFinite
+module
+
+public import RingResearch.ACFinite
+
+@[expose] public section
+
 
 /-!
 # The two old subrings of one finite stage

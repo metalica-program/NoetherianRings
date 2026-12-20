@@ -1,4 +1,9 @@
-import RingResearch.NHHoriz
+module
+
+public import RingResearch.NHHoriz
+
+@[expose] public section
+
 
 /-!
 # Ascending chain condition for the kernel of X-1

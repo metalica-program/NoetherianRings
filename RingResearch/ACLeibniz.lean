@@ -1,4 +1,9 @@
-import RingResearch.ACAxis
+module
+
+public import RingResearch.ACAxis
+
+@[expose] public section
+
 
 /-!
 # Scalar derivations, and a test for noncancellation

@@ -1,4 +1,9 @@
-import RingResearch.Layers
+module
+
+public import RingResearch.Layers
+
+@[expose] public section
+
 
 /-!
 # Compatible numberings and the triangle inequality

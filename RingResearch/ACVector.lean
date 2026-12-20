@@ -1,4 +1,9 @@
-import RingResearch.ACVertical
+module
+
+public import RingResearch.ACVertical
+
+@[expose] public section
+
 
 /-!
 # Finite coefficient vectors with no independence requirement

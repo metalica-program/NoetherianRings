@@ -1,4 +1,9 @@
-import RingResearch.ACLocal
+module
+
+public import RingResearch.ACLocal
+
+@[expose] public section
+
 
 /-!
 # Local hypotheses in the ambient ring and the final quantifiers

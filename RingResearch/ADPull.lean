@@ -1,4 +1,9 @@
-import RingResearch.ADRestrict
+module
+
+public import RingResearch.ADRestrict
+
+@[expose] public section
+
 
 /-!
 # Cyclic quotients after one descent from T to a subring

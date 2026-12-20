@@ -1,4 +1,9 @@
-import RingResearch.Localization
+module
+
+public import RingResearch.Localization
+
+@[expose] public section
+
 
 /-!
 # Clearing denominators on the correct side

@@ -1,4 +1,9 @@
-import RingResearch.ACMirror
+module
+
+public import RingResearch.ACMirror
+
+@[expose] public section
+
 
 /-!
 # Finite depth in a tower and the two possible orientations

@@ -1,4 +1,9 @@
-import RingResearch.ACDefined
+module
+
+public import RingResearch.ACDefined
+
+@[expose] public section
+
 
 /-!
 # The field data needed at a single stage

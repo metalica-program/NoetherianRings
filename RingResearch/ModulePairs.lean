@@ -1,4 +1,9 @@
-import RingResearch.ModuleVersion
+module
+
+public import RingResearch.ModuleVersion
+
+@[expose] public section
+
 
 /-! # All three pairs in the actual successive-quotient definition. -/
 

@@ -1,4 +1,9 @@
-import RingResearch.ACCuts
+module
+
+public import RingResearch.ACCuts
+
+@[expose] public section
+
 
 /-!
 # An infinite descending sequence of completely prime ideals

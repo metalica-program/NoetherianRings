@@ -1,4 +1,9 @@
-import RingResearch.Distance
+module
+
+public import RingResearch.Distance
+
+@[expose] public section
+
 
 /-!
 # Orders of level sets closed under the two transition laws

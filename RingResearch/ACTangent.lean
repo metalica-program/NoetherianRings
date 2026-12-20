@@ -1,4 +1,9 @@
-import RingResearch.ACGuard
+module
+
+public import RingResearch.ACGuard
+
+@[expose] public section
+
 
 /-!
 # Generators for the centralizer of the chosen direction

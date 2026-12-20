@@ -1,4 +1,9 @@
-import RingResearch.NHSkew
+module
+
+public import RingResearch.NHSkew
+
+@[expose] public section
+
 
 /-!
 # A left and right Hilbert basis proof for skew polynomials

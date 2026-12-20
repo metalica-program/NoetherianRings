@@ -1,9 +1,14 @@
-import Mathlib.Algebra.SkewPolynomial.Basic
-import Mathlib.RingTheory.Noetherian.Basic
-import Mathlib.RingTheory.Ideal.Operations
-import Mathlib.Algebra.Ring.Opposite
-import Mathlib.Order.OrderIsoNat
-import Mathlib.Algebra.Ring.Aut
+module
+
+public import Mathlib.Algebra.SkewPolynomial.Basic
+public import Mathlib.RingTheory.Noetherian.Basic
+public import Mathlib.RingTheory.Ideal.Operations
+public import Mathlib.Algebra.Ring.Opposite
+public import Mathlib.Order.OrderIsoNat
+public import Mathlib.Algebra.Ring.Aut
+
+@[expose] public section
+
 
 namespace RingResearch.Height
 open MulOpposite

@@ -1,5 +1,10 @@
-import RingResearch.ACAnswer
-import RingResearch.ACIdeal
+module
+
+public import RingResearch.ACAnswer
+public import RingResearch.ACIdeal
+
+@[expose] public section
+
 
 /-!
 # Problems 4(a), (b) and (c), with the full lattice of two-sided ideals

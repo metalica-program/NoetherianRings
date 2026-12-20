@@ -1,4 +1,9 @@
-import RingResearch.NHBridge
+module
+
+public import RingResearch.NHBridge
+
+@[expose] public section
+
 
 /-!
 # Complete primality and height bounds below the distinguished prime

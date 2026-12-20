@@ -1,6 +1,11 @@
-import RingResearch.NHFinite
-import RingResearch.NHFlags
-import Mathlib.Algebra.Field.Rat
+module
+
+public import RingResearch.NHFinite
+public import RingResearch.NHFlags
+public import Mathlib.Algebra.Field.Rat
+
+@[expose] public section
+
 
 /-!
 # A two-sided Noetherian domain with a maximal ideal of infinite height

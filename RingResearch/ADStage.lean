@@ -1,5 +1,10 @@
-import RingResearch.ADWindow
-import RingResearch.ACScalar
+module
+
+public import RingResearch.ADWindow
+public import RingResearch.ACScalar
+
+@[expose] public section
+
 
 /-!
 # Dimension bounds for the finite stages and the protected cyclic quotients

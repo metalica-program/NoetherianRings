@@ -1,4 +1,9 @@
-import RingResearch.Domain
+module
+
+public import RingResearch.Domain
+
+@[expose] public section
+
 
 /-!
 # Two-sided noetherian domains with unequal Krull dimensions

@@ -1,40 +1,45 @@
-import Mathlib.SetTheory.Ordinal.Basic
-import Mathlib.Order.Filter.AtTopBot.Basic
-import Mathlib.Order.Interval.Set.Basic
-import Mathlib.Order.Hom.Basic
-import Mathlib.SetTheory.Ordinal.Arithmetic
-import Mathlib.Order.OrderIsoNat
-import Mathlib.Order.WellFoundedSet
-import Mathlib.Order.UpperLower.Closure
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Sets
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.RingTheory.Noetherian.Basic
-import Mathlib.RingTheory.Ideal.Operations
-import Mathlib.Data.Finsupp.Basic
-import Mathlib.Algebra.Ring.Opposite
-import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Finsupp.Fintype
-import Mathlib.Data.Finsupp.Order
-import Mathlib.Algebra.MvPolynomial.Division
-import Mathlib.Algebra.MvPolynomial.Rename
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.RingTheory.MvPolynomial.Basic
-import Mathlib.Algebra.Field.Rat
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.RingTheory.Ideal.Quotient.Operations
-import Mathlib.RingTheory.Localization.Basic
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.RingTheory.MvPolynomial.MonomialOrder
-import Mathlib.LinearAlgebra.Quotient.Basic
-import Mathlib.Algebra.Module.Projective
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
-import Mathlib.Algebra.Category.ModuleCat.Ext.Baer
+module
+
+public import Mathlib.SetTheory.Ordinal.Basic
+public import Mathlib.Order.Filter.AtTopBot.Basic
+public import Mathlib.Order.Interval.Set.Basic
+public import Mathlib.Order.Hom.Basic
+public import Mathlib.SetTheory.Ordinal.Arithmetic
+public import Mathlib.Order.OrderIsoNat
+public import Mathlib.Order.WellFoundedSet
+public import Mathlib.Order.UpperLower.Closure
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Sets
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.RingTheory.Noetherian.Basic
+public import Mathlib.RingTheory.Ideal.Operations
+public import Mathlib.Data.Finsupp.Basic
+public import Mathlib.Algebra.Ring.Opposite
+public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Finsupp.Fintype
+public import Mathlib.Data.Finsupp.Order
+public import Mathlib.Algebra.MvPolynomial.Division
+public import Mathlib.Algebra.MvPolynomial.Rename
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.RingTheory.MvPolynomial.Basic
+public import Mathlib.Algebra.Field.Rat
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.RingTheory.Localization.Basic
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
+public import Mathlib.LinearAlgebra.Quotient.Basic
+public import Mathlib.Algebra.Module.Projective
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
+public import Mathlib.Algebra.Category.ModuleCat.Ext.Baer
+
+@[expose] public section
+
 
 /-! # A two-sided Noetherian domain of right global dimension 2 and right Krull dimension 3
 

@@ -1,4 +1,9 @@
-import RingResearch.ACRows
+module
+
+public import RingResearch.ACRows
+
+@[expose] public section
+
 
 /-!
 # The first kernel, before the infinite descent
