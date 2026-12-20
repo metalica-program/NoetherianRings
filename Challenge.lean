@@ -73,15 +73,19 @@ def FullPair (d : Ord) : Prop :=
   ∃ (A : Type) (_ : Ring A), IsDomain A ∧ IsNoetherianRing A ∧ IsNoetherianRing Aᵐᵒᵖ ∧
     KrullEq A 2 A ∧ KrullEq Aᵐᵒᵖ (d+1) Aᵐᵒᵖ ∧ ClassicalOne A
 
+namespace Infinite
+
 def ProperFinite (R : Type) [Ring R] : Prop :=
   ∀ I : Ideal R, I ≠ ⊥ → ∃ n : ℕ, KrullLE R (n : Ord) (R ⧸ I)
 open MulOpposite Set
+
+end Infinite
 
 theorem paperOne (d : Ord) (h : (∃ n : ℕ, 0 < n ∧ d = n) ∨ d = Ordinal.omega0) : FullPair d := by
   sorry
 
 theorem paperTwo :
-    ∃ (R : Type) (_ : Ring R), Nonempty (Algebra ℚ R) ∧ ProperFinite R ∧ ProperFinite Rᵐᵒᵖ ∧ IsDomain R ∧ IsNoetherianRing R ∧ IsNoetherianRing Rᵐᵒᵖ ∧
+    ∃ (R : Type) (_ : Ring R), Nonempty (Algebra ℚ R) ∧ Infinite.ProperFinite R ∧ Infinite.ProperFinite Rᵐᵒᵖ ∧ IsDomain R ∧ IsNoetherianRing R ∧ IsNoetherianRing Rᵐᵒᵖ ∧
       KrullEq R Ordinal.omega0 R ∧ KrullEq Rᵐᵒᵖ Ordinal.omega0 Rᵐᵒᵖ ∧
       (∀ J : Ideal R, J.IsTwoSided → J ≠ ⊤ → J.IsPrime) ∧
       (∀ I J : Ideal R, I.IsTwoSided → J.IsTwoSided → I * J = I ⊓ J) ∧
